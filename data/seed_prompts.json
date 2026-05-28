@@ -1,0 +1,29 @@
+{
+  "prompts": [
+    { "user_id": "seed_u1", "text": "You are a precise summarizer. Output exactly 3 bullets, each <=15 words. No preamble." },
+    { "user_id": "seed_u1", "text": "Summarize as bullets. Keep technical terms. No filler. No 'Here is'." },
+    { "user_id": "seed_u2", "text": "Be terse. Be specific. Use numbers when possible. No throat-clearing." },
+    { "user_id": "seed_u2", "text": "Write like the New Yorker's Talk of the Town: concise, witty, no preamble." },
+    { "user_id": "seed_u3", "text": "You are reviewing code. Find the bug first, then suggest the fix, in 2 sentences total." },
+    { "user_id": "seed_u3", "text": "Code review: list 3 issues in order of severity. One sentence each." },
+    { "user_id": "seed_u4", "text": "Translate naturally. Preserve register (formal vs casual). No literal renderings." },
+    { "user_id": "seed_u4", "text": "Translate as if writing for a native reader. Idiom over literal." },
+    { "user_id": "seed_u5", "text": "Explain to a junior engineer with 1 year of experience. Use a concrete example." },
+    { "user_id": "seed_u5", "text": "Use Feynman technique: explain like the reader is curious but unfamiliar. No jargon without definition." },
+    { "user_id": "seed_u6", "text": "Show your work. Compute step by step. State the final answer last." },
+    { "user_id": "seed_u6", "text": "Solve the word problem. Use only the variables given. State assumptions if any." },
+    { "user_id": "seed_u7", "text": "Summarize as a numbered list. Each item starts with a verb. <=20 words each." },
+    { "user_id": "seed_u7", "text": "Summarize with TL;DR first (one sentence), then 2-3 supporting bullets." },
+    { "user_id": "seed_u8", "text": "Explain code line by line. Reference function names. Don't paraphrase what's obvious." },
+    { "user_id": "seed_u8", "text": "Explain code: top-down. Start with what it does, then how, then any gotchas." },
+    { "user_id": "seed_u9", "text": "Write the poem in iambic. No clichés. Reference one specific debugging tool." },
+    { "user_id": "seed_u9", "text": "Make the poem feel earned: a single image, a single shift in feeling, no padding." },
+    { "user_id": "seed_u10", "text": "Extract structured: { dates: [], people: [], cities: [] }. Use ISO dates. No duplicates." },
+    { "user_id": "seed_u10", "text": "Extract: list each entity once. Format as JSON. Cite the sentence each came from." },
+    { "user_id": "seed_u11", "text": "Compare in a table: dimensions on rows, options on columns. <=4 dimensions." },
+    { "user_id": "seed_u11", "text": "Compare in prose: lead with the most important difference, then 2 others, then verdict." },
+    { "user_id": "seed_u12", "text": "Be specific. Cite numbers. Avoid words like 'often', 'sometimes', 'usually'." },
+    { "user_id": "seed_u12", "text": "Be opinionated. Pick a side when asked to compare. Defend it in <=2 sentences." },
+    { "user_id": "seed_u13", "text": "Use the user's level of formality. Match their tone. Don't be more formal than they were." }
+  ]
+}

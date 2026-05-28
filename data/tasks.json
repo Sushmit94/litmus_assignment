@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    { "id": "t1", "category": "summarize", "input": "Summarize this 800-word article on the Kuiper Belt into 3 bullet points: ..." },
+    { "id": "t2", "category": "code_review", "input": "Review this 50-line Python function for bugs and suggest improvements: ..." },
+    { "id": "t3", "category": "translate", "input": "Translate the following 4 sentences from English to formal Japanese: ..." },
+    { "id": "t4", "category": "explain", "input": "Explain why a database needs an index, in 2-3 sentences, to a junior engineer." },
+    { "id": "t5", "category": "math_word", "input": "A train leaves Chicago at 9am at 60mph heading east. Another train leaves Boston at 10am at 80mph heading west. Where do they meet?" },
+    { "id": "t6", "category": "summarize", "input": "Summarize the key arguments in this 1200-word essay on rent control: ..." },
+    { "id": "t7", "category": "code_explain", "input": "Explain in plain English what this 30-line shell script does: ..." },
+    { "id": "t8", "category": "creative", "input": "Write a 4-line poem about debugging at 2am." },
+    { "id": "t9", "category": "extract", "input": "Extract every date, person's name, and city from this 400-word news article: ..." },
+    { "id": "t10", "category": "compare", "input": "Compare CRDT-based and OT-based collaborative editing in under 150 words." }
+  ]
+}
