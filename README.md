@@ -2,7 +2,7 @@
 
 ## Overview
 
-Every team building with LLMs eventually realizes the same thing: you can't tell which prompt is better by squinting at examples. You need to run them head-to-head against the same inputs, score the outputs, and watch a ranking shake out over many comparisons. This is the category of products that includes Chatbot Arena, Copilot Arena, and a growing number of internal eval platforms at every AI lab. The systems problem is much less about LLM calls (those are easy) and much more about scheduling: 10 concurrent slots, 200 prompts wanting to fight, a budget that can't be blown, fairness so no single prompt or user is starved.
+Every team building with LLMs eventually realizes the same thing: you can't tell which prompt is better by squinting at examples. You need to run them head-to-head against the same inputs, score the outputs, and watch a ranking shake out over many comparisons. This is the category of products that includes Chatbot Arena, Copilot Arena, and a growing number of internal eval platforms at every AI lab. 
 
 You're going to build the backend for one. Submit prompts. The system picks pairs, runs both against the same task, an LLM judges, ratings update. A leaderboard reflects the current best. All under hard production constraints (rate limit, budget, fairness across users) that make the systems decisions matter.
 
